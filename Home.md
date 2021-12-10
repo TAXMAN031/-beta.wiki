@@ -10,7 +10,7 @@ hello test.
 
 ＃会社法・商法
 
-＃法律コラム（雑記）
+[＃法律コラム（雑記）](https://github.com/TAXMAN031/-beta/wiki/%E6%B3%95%E5%BE%8B%E3%82%B3%E3%83%A9%E3%83%A0%EF%BC%88%E9%9B%91%E8%A8%98%EF%BC%89)
 
 
 会計・経営学
