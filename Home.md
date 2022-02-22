@@ -6,7 +6,7 @@ hello test.
 
 [＃民法](https://github.com/TAXMAN031/-try/wiki/%E6%B0%91%E6%B3%95%EF%BC%88%E6%B3%95%E5%BE%8B%E5%8B%89%E5%BC%B7%E3%83%8E%E3%83%BC%E3%83%88%EF%BC%89)
 
-[＃労働関係法](https://github.com/TAXMAN031/-beta/wiki/%E5%8A%B4%E5%83%8D%E9%96%A2%E9%80%A3%E6%B3%95/_edit)
+[＃労働関係法](https://github.com/TAXMAN031/-beta/wiki/%E5%8A%B4%E5%83%8D%E9%96%A2%E9%80%A3%E6%B3%95)
 
 ＃会社法・商法
 
