@@ -8,7 +8,7 @@ hello test.
 
 [＃労働関係法](https://github.com/TAXMAN031/-beta/wiki/%E5%8A%B4%E5%83%8D%E9%96%A2%E9%80%A3%E6%B3%95)
 
-[＃国際労働関係法](https://github.com/TAXMAN031/-beta/wiki/%E5%8A%B4%E5%83%8D%E9%96%A2%E9%80%A3%E6%B3%95)
+[＃国際労働関係法](https://github.com/TAXMAN031/-beta/wiki/%E5%9B%BD%E9%9A%9B%E5%8A%B4%E5%83%8D%E9%96%A2%E4%BF%82%E6%B3%95)
 
 ＃会社法・商法
 
